@@ -103,22 +103,22 @@ Ce package se comporte comme un radar du tank. Il permet de définir l'orientati
 # Le manuel de l'utilisation:
 
 ## Mode Dev:
-  Pour y accéder, il faut clicker sur le bouton ![](https://github.com/zaydhach/JavaBotV2/blob/master/JavabotsV2/src/ressources/Code-50.png).  
-  Dans ce mode, l'utilisateur pourra rajouter des tanks en cliquant sur le bouton ![](https://github.com/zaydhach/JavaBotV2/blob/master/JavabotsV2/src/ressources/Plus%20Math-50.png). Une fenêtre s'affiche pour permettre l'ajout d'un nouveau tank tout en lui affectant un nom et une couleur qu'on choisi depuis une palette.  
+  Pour y accéder, il faut clicker sur le bouton ![](https://github.com/zaydhach/ThePyBotWarPro/blob/master/src/ressources/Code-50.png).  
+  Dans ce mode, l'utilisateur pourra rajouter des tanks en cliquant sur le bouton ![](https://github.com/zaydhach/ThePyBotWarPro/blob/master/src/ressources/Plus%20Math-50.png). Une fenêtre s'affiche pour permettre l'ajout d'un nouveau tank tout en lui affectant un nom et une couleur qu'on choisi depuis une palette.  
   
   Pour rajouter un script dans un tank, il faudra l'écrire dans l'éditeur de code en dessous de la liste des tanks. Juste en dessous de l'éditeur, il y a une petite page qui contient des instructions qui peuvent aider l'utilisateur pour faire bouger le tank auquel il affecte le code source.  
-  Il est possible d'importer un script qui existe déjà sur la machine en appuyant sur le bouton ![](https://github.com/zaydhach/JavaBotV2/blob/master/JavabotsV2/src/ressources/Add%20File-50.png). 
+  Il est possible d'importer un script qui existe déjà sur la machine en appuyant sur le bouton ![](https://github.com/zaydhach/ThePyBotWarPro/blob/master/src/ressources/Add%20File-50.png). 
 
 ## Mode Jeu:  
-  Pour y accéder, il faut clicker sur le bouton ![](https://github.com/zaydhach/JavaBotV2/blob/master/JavabotsV2/src/ressources/Controller-50'.png).  
+  Pour y accéder, il faut clicker sur le bouton ![](https://github.com/zaydhach/ThePyBotWarPro/blob/master/src/ressources/Controller-50'.png).  
   
   Dans ce mode, l'utilisateur peut glisser les tanks programmés pour que ces derniers bougent selon le script qu'on leur a donné. Il pourra aussi modifier un tank en faisant un clic droit dessus, une fenêtre s'affiche pour permettre de changer le nom et la couleur.  
-  L'utilisateur peut aussi supprimer un tank en appuyant sur le bouton ![](https://github.com/zaydhach/JavaBotV2/blob/master/JavabotsV2/src/ressources/Delete.png), mais il faut d'abord sélectionner le tank en question depuis le panneau et non pas l'arène.  
-  Pour ce faire, l'utilisateur doit appuyer sur le bouton ![](https://github.com/zaydhach/JavaBotV2/blob/master/JavabotsV2/src/ressources/Sleep%20Mode-50.png) . Et pour arrêter les tanks il faudra appuyer sur le bouton ![](https://github.com/zaydhach/JavaBotV2/blob/master/JavabotsV2/src/ressources/Start-50.png)  
+  L'utilisateur peut aussi supprimer un tank en appuyant sur le bouton ![](https://github.com/zaydhach/ThePyBotWarPro/blob/master/src/ressources/Delete.png), mais il faut d'abord sélectionner le tank en question depuis le panneau et non pas l'arène.  
+  Pour ce faire, l'utilisateur doit appuyer sur le bouton ![](https://github.com/zaydhach/ThePyBotWarPro/blob/master/src/ressources/Sleep%20Mode-50.png) . Et pour arrêter les tanks il faudra appuyer sur le bouton ![](https://github.com/zaydhach/ThePyBotWarPro/blob/master/src/ressources/Start-50.png)  
 
 
 ## Mode Debug:
-  Pour y accéder, il faut clicker sur le bouton ![](https://github.com/zaydhach/JavaBotV2/blob/master/JavabotsV2/src/ressources/Bug-50.png).  
+  Pour y accéder, il faut clicker sur le bouton ![](https://github.com/zaydhach/ThePyBotWarPro/blob/master/src/ressources/Bug-50.png).  
 
   Dans ce mode, l'utilisateur pour code et jouer au même temps car il regroupe les deux modes Jeu et Dev. On pourra aussi savoir si on a des erreurs dans le script grâce à la console qui affiche la sortie du code exécuté.
 
