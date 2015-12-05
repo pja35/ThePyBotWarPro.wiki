@@ -1,0 +1,137 @@
+# Informations générales
+
+### Nom du logiciel: 
+_**PyBotWar Pro.**_
+
+### Nom du groupe:
+_**Léopard 2A7.**_
+
+### Membres du groupe:
+* **[Motez MOUELHI.](mailto:mouelhi.motez13@gmail.com)**
+
+* **[Zayd HACHCHAM.](mailto:zayd.hach@gmail.com)**
+
+* **[Zakaria CHOUAFIA.](mailto:zakaria.chouafia@gmail.com)**
+
+### Les encadrants: 
+* **[Mr. Pablo Arrighi.](http://pageperso.lif.univ-mrs.fr/~pablo.arrighi/)**
+  
+* **[Mr. Kevin Perrot.](http://pageperso.lif.univ-mrs.fr/~kevin.perrot/)**
+  
+### Le langage de programmation utilisé: 
+* **JAVA.**
+
+### Les logiciels utilisés: 
+* **Eclipse PlatForm.**
+* **Inkscape.**
+
+***
+
+# Informations techniques
+
+## Résumé du sujet:
+
+  PyBotWar est un jeu éducatif visant à enseigner la programmation en **Python** de façon ludique et il cible surtout des collégiens et des lycéens. Il s’agit de programmer le comportement de tanks, qui combattent ensuite dans une arène.  
+
+## Travail demandé:
+
+L’objectif de ce projet est de récupérer chacune de ces caractéristiques et d’obtenir une version totalement achevée du logiciel:
+
+* Parfaitement utilisable par les collégiens et les lycéens.
+* Entièrement testée: 
+* En effectuant tous les tests structurels et fonctionnels.
+ * Test unitaires - Test d'intégration - Test système - Test d'acceptation.  
+* Bien structurée.
+* Bien documentée.
+* Évolutive: qui est susceptible de transformations progressives.
+* Basée sur les sources et les projets qui existent déjà. 
+* Dotée d'une jolie interface graphique de jeu bien améliorée.
+* Prête au déploiement.
+
+## Les sources utilisées:
+
+Nous avons baser notre travail sur  trois versions de ce logiciel:
+
+1. L’une où le déplacement des tanks est très fluide[https://github.com/pja35/JavaBotV2].
+1. L’autre offrant du syntax-highlighting pour l’édition du code python, et un drag’n drop achevé [https://github.com/kevinperrot/Demacian-tanks].
+1. Une troisième où les fenêtres sont redimensionnables et ergonomiques [https://github.com/pja35/TorTank].
+
+***
+
+# L'architecture de l'application:  
+![](https://github.com/pja35/JavaBotV2/blob/master/ThinkTank-master/Rapports/Diagramme%20final.png)
+# Les packages:
+
+## Graphics:
+Le rôle de la partie graphique dans le projet Javabot est d'assurer l'affichage des différents éléments du jeu original Pybotwar. Notre version du jeu Pybotwar se doit d'être plus jolie graphiquement et mieux pensée afin que l'utilisateur puisse s'y retrouver facilement. L'interface est une donnée importante surtout lorsque le produit est destiné au un public non-averti. 
+* **MainWindow:** elle se charge d'afficher le jeu. Cette fenêtre représente l'interface que verra l'utilisateur en lançant l'application.  
+* **PanneauDessin:** elle dessine les différents éléments qui devront être visible à l’intérieur de la fenêtre principale.  
+* **GraphiqueInterface:** 
+* **GraphiqueCreateTank:** elle permet d'ajouter et de modifier un tank en lui attribuant une couleur et un nom.  
+* **Sprite:** c'est une simple classe qui permet de lire toutes les images qui s'affichent sur l'interface.  
+* **SpriteSet:** elle d'initialiser une liste de tanks et de charger le images de ces derniers.  
+
+## Intelligences:
+Le but du module d'intelligences artificielles est de charger des scripts utilisateurs et d'en déduire les actions que les tanks effectuerons pour les communiquer au module qui gère la physique du jeu.  
+
+Le cahier des charges spécifiant que les scripts doivent pouvoir être écrit dans le langage python, et comme l'équipe de développement est peu familiarisée avec ce langage, nous avons choisi d'effectuer la majorité de la programmation en langage Java, puis d'interfacer les scripts pythons utilisateurs avec ce langage.  
+* **Intelligence:** elle charge les scripts pythons utilisateurs, puis les exécutent sur un thread dédié avec l'interpréteur de python pour java Jypthon.  
+* **TankRemote:** elle génère des « télécommandes » permettant aux scripts pythons de piloter leurs tanks respectifs.  
+* **Intelligences:** elle génère les Intelligences (classe **Intelligence**), les met dans une liste et les supervises.  
+* **Action:** énumération des actions pouvant être choisis par les scripts IA.  
+* **Script: c'est une classe qui contient les instructions et attribue le chemin du fichier script sélectionné. Elle permet aussi de générer des fichiers .py temporaires**.  
+
+## Physics:
+Le module physique est au cœur du projet car il définit les règles du jeu. En effet, il génère le terrain et tous les objets qui s'y trouvent et coordonne leurs actions. Ce module interagit fortement avec le module d'intelligence artificielle pour les actions des tanks et avec le module graphique auquel il transmet tous les informations nécessaire à l'affichage.  
+* **Physique:** elle est chargée des interactions avec les autres modules. Elle contient des méthodes pour interagir avec les classes hors du package et l’énumération des type qui compose le terrain.  
+* **Terrain:** contient la matrice d'objet et gère leurs créations et déplacements.  
+* **ObjetTT:** elle est implémentée par tous les objets contenu dans la matrices.  
+* **Vide:** elle implémente **ObjetTT** et représente une case vide sur le terrain.  
+* **Mur:** idem que **Vide** mais pour un mur sur le terrain.  
+* **Mobile:** elle contient les attributs et méthodes communes aux objets se déplaçant sur le terrain.  
+* **Tank:** elle hérite de **Mobile** et fait la liaison avec l'intelligence artificielle.  
+* **Projectile:** la deuxième et dernière classe qui hérite de **Mobile**, qui correspond à objet créé lorsqu'un tank tire.  
+* **Arme:** peu utile pour l'instant mais qui facilitera l'ajout de nouveau type de projectile.  
+* **Direction:**  permet de donner la direction d'un mobile.  
+* **TestPhysics:** elle contient les différent jeu de test.
+
+## Sensors:
+
+Ce package se comporte comme un radar du tank. Il permet de définir l'orientation, la position du tank et calcul la distance qui le sépare d'un obstacle.
+
+
+# Le manuel de l'utilisation:
+
+## Mode Dev:
+  Pour y accéder, il faut clicker sur le bouton ![](https://github.com/zaydhach/JavaBotV2/blob/master/JavabotsV2/src/ressources/Code-50.png).  
+  Dans ce mode, l'utilisateur pourra rajouter des tanks en cliquant sur le bouton ![](https://github.com/zaydhach/JavaBotV2/blob/master/JavabotsV2/src/ressources/Plus%20Math-50.png). Une fenêtre s'affiche pour permettre l'ajout d'un nouveau tank tout en lui affectant un nom et une couleur qu'on choisi depuis une palette.  
+  
+  Pour rajouter un script dans un tank, il faudra l'écrire dans l'éditeur de code en dessous de la liste des tanks. Juste en dessous de l'éditeur, il y a une petite page qui contient des instructions qui peuvent aider l'utilisateur pour faire bouger le tank auquel il affecte le code source.  
+  Il est possible d'importer un script qui existe déjà sur la machine en appuyant sur le bouton ![](https://github.com/zaydhach/JavaBotV2/blob/master/JavabotsV2/src/ressources/Add%20File-50.png). 
+
+## Mode Jeu:  
+  Pour y accéder, il faut clicker sur le bouton ![](https://github.com/zaydhach/JavaBotV2/blob/master/JavabotsV2/src/ressources/Controller-50'.png).  
+  
+  Dans ce mode, l'utilisateur peut glisser les tanks programmés pour que ces derniers bougent selon le script qu'on leur a donné. Il pourra aussi modifier un tank en faisant un clic droit dessus, une fenêtre s'affiche pour permettre de changer le nom et la couleur.  
+  L'utilisateur peut aussi supprimer un tank en appuyant sur le bouton ![](https://github.com/zaydhach/JavaBotV2/blob/master/JavabotsV2/src/ressources/Delete.png), mais il faut d'abord sélectionner le tank en question depuis le panneau et non pas l'arène.  
+  Pour ce faire, l'utilisateur doit appuyer sur le bouton ![](https://github.com/zaydhach/JavaBotV2/blob/master/JavabotsV2/src/ressources/Sleep%20Mode-50.png) . Et pour arrêter les tanks il faudra appuyer sur le bouton ![](https://github.com/zaydhach/JavaBotV2/blob/master/JavabotsV2/src/ressources/Start-50.png)  
+
+
+## Mode Debug:
+  Pour y accéder, il faut clicker sur le bouton ![](https://github.com/zaydhach/JavaBotV2/blob/master/JavabotsV2/src/ressources/Bug-50.png).  
+
+  Dans ce mode, l'utilisateur pour code et jouer au même temps car il regroupe les deux modes Jeu et Dev. On pourra aussi savoir si on a des erreurs dans le script grâce à la console qui affiche la sortie du code exécuté.
+
+# La liste des bugs:  
+
+* **La redimensionnalité de l'arène:** quand on switch en mode Jeu, le panneau de dessin ne prend pas la taille du panel jusqu'à ce qu'on redimensionne l'interface de l'application.  
+* **La modification des tanks:** quand on veut modifier un tank, on voit sur la nouvelle fenêtre un tank bleu alors que la cloueur n'est pas sélectionnée.  
+* **Le panneau des tanks:** lors de l'ajout d'un grand nombre de tanks, le panel s'élargie. Pour corriger ce bug, il faudra mettre un JScrollPane à la place du JPanel.
+
+# TODO:
+
+* L’amélioration graphique de l'application.  
+* L’amélioration des scripts.  
+* Rajouter des sons.  
+* Créer des levels.  
+* Permettre à l'utilisateur de rajouter et déplacer des murs.  
