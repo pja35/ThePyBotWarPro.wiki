@@ -21,5 +21,7 @@
  * **[Mode Dev](#mode-dev)**  
  * **[Mode Jeu](#mode-jeu)**  
  * **[Mode Debug](#mode-debug)**  
+* **[Le lancement de l'application](#le-lancement-de-lapplication)**  
+ * **[Sous Linux](#sous-linux)**  
 * **[La liste des bugs](#la-liste-des-bugs)**  
 * **[TODO](#todo)**  
