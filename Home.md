@@ -128,6 +128,12 @@ Ce package se comporte comme un radar du tank. Il permet de définir l'orientati
 * **La modification des tanks:** quand on veut modifier un tank, on voit sur la nouvelle fenêtre un tank bleu alors que la cloueur n'est pas sélectionnée.  
 * **Le panneau des tanks:** lors de l'ajout d'un grand nombre de tanks, le panel s'élargie. Pour corriger ce bug, il faudra mettre un JScrollPane à la place du JPanel.
 
+# Le lancement de l'application:  
+## Sous Linux:  
+Pour Lancer l'application, il suffit de se placer dans le répertoire "Pybotwar" et exécuter le script "pybotwar.sh" :
+
+/ThePyBotWarPro/Pybotwar$ bash pybotwar.sh
+
 # TODO:
 
 * L’amélioration graphique de l'application.  
