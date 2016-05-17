@@ -136,13 +136,12 @@ Pour Lancer l'application, il suffit de se placer dans le répertoire "Pybotwar"
 
 
 #Etude de mémoire
-Durant de nos tests du jeu, nous sentions quelques lenteurs au niveau de nos ordinateurs à chaque fois qu'on le lançait,
+* Durant nos tests du jeu, nous sentions quelques lenteurs au niveau de nos ordinateurs à chaque fois qu'on le lançait,
 les ventilateurs commençaient aussi à tourner à fond.
-Nous avions donc pensé à vérifier les performances du jeu, nous avons commencé par utiliser l'outil eclipse "JVM Monitor" qui permet entre autres d'observer l'usage de la mémoire et
-du CPU.
-Au démarrage du jeu, l'utilisation du CPU de la JVM et de la mémoire semblait correct  jusqu'à ce qu'on ajoute 
+*Nous avions donc pensé à vérifier les performances du jeu, nous avons commencé par utiliser l'outil eclipse "JVM Monitor" qui permet entre autres d'observer l'usage de la mémoire et du CPU.
+* Au démarrage du jeu, l'utilisation du CPU de la JVM et de la mémoire semblait correct  jusqu'à ce qu'on ajoute 
 des tanks et qu'on appuye le bouton "start", la consommation montait énormément : 100% du CPU de la JVM et 280M de mémoire.
-Nous avons alors commencé à utiliser un deuxième outil eclipse "Eclipse Memory Analyzer", cet outil permet d'aider à 
+* Nous avons alors commencé à utiliser un deuxième outil eclipse "Eclipse Memory Analyzer", cet outil permet d'aider à 
 trouver où se situent les fuites mémoires et de détecter les gaspillages et améliorations possibles de l'utilisation de la
 mémoire. c'est là le point fort de cet outil.
 
