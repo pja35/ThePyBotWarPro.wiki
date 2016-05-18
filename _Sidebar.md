@@ -1,8 +1,7 @@
 **Menu**
 ***
 * **[Informations générales](#informations-g%C3%A9n%C3%A9rales)**  
- * **[Nom du logiciel](#nom-du-logiciel)**  
- * **[Nom du groupe](#nom-du-groupe)**  
+ * **[Nom du logiciel](#nom-du-logiciel)**   
  * **[Membres du groupe](#membres-du-groupe)**  
  * **[Les encadrants](#les-encadrants)**  
  * **[Le langage de programmation utilisé](#le-langage-de-programmation-utilis%C3%A9)**  
@@ -12,15 +11,21 @@
  * **[Travail demandé](#travail-demand%C3%A9)**  
  * **[Les sources utilisées](#les-sources-utilis%C3%A9es)**  
 * **[L'architecture de l'application](#larchitecture-de-lapplication)**  
+ * **[Graphics](#graphics-)**
+ * **[Physics](#physics-)**
+ * **[Intelligence](#intelligence-)**
 * **[Les packages](#les-packages)**  
  * **[Graphics](#graphics)**  
  * **[Intelligences](#intelligences)**  
  * **[Physics](#physics)**  
  * **[Sensors](#sensors)**  
-* **[Le manuel de l'utilisation](#le-manuel-de-lutilisation)**  
- * **[Mode Dev](#mode-dev)**  
- * **[Mode Jeu](#mode-jeu)**  
- * **[Mode Debug](#mode-debug)**  
+* **[Le manuel de l'utilisation](#le-manuel-de-lutilisation)**
+ * **[Modes de jeu](#modes-de-jeu-)**  
+  * **[Mode Dev](#mode-dev)**  
+  * **[Mode Jeu](#mode-jeu)**  
+  * **[Mode Debug](#mode-debug)**  
+ * **[Fonctionnalités](#fonctionnalités-)**
+  * **[Undo / Redo](#undo--redo-)**
 * **[Le lancement de l'application](#le-lancement-de-lapplication)**  
  * **[Sous Linux](#sous-linux)**  
 * **[La liste des bugs](#la-liste-des-bugs)**  
