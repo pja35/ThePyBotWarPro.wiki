@@ -58,8 +58,19 @@ Nous avons baser notre travail sur  trois versions de ce logiciel:
 
 ***
 
-# L'architecture de l'application:  
-![](https://github.com/pja35/JavaBotV2/blob/master/ThinkTank-master/Rapports/Diagramme%20final.png)
+# L'architecture de l'application :  
+## Graphics :
+
+![](https://github.com/BKader44/PyBotWarV4/blob/master/Diag.%20Classe%20Projet/Graphics.png)
+
+## Physics :
+
+![](https://github.com/BKader44/PyBotWarV4/blob/master/Diag.%20Classe%20Projet/Physics.png)
+
+## Intelligence :
+
+![](https://github.com/BKader44/PyBotWarV4/blob/master/Diag.%20Classe%20Projet/Intelligences.png)
+
 # Les packages:
 
 ## Graphics:
