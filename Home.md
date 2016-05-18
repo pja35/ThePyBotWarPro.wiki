@@ -1,17 +1,16 @@
 # Informations générales
 
 ### Nom du logiciel: 
-_**PyBotWar Pro.**_
+_**PyBotWar V4.**_
 
-### Nom du groupe:
-_**Léopard 2A7.**_
+### Membres du groupe :
 
-### Membres du groupe:
-* **[Motez MOUELHI.](mailto:mouelhi.motez13@gmail.com)**
+* **[Abdelkader BENAMEUR.](mailto:benameur.kader@gmail.com)**
 
-* **[Zayd HACHCHAM.](mailto:zayd.hach@gmail.com)**
+* **[Mohamed Rida LAMRIS.](mailto:ridalamris@gmail.com)**
 
-* **[Zakaria CHOUAFIA.](mailto:zakaria.chouafia@gmail.com)**
+* **[Mouad SALHI.](mailto:mouadsalhi5@gmail.com)**
+
 
 ### Les encadrants: 
 * **[Mr. Pablo Arrighi.](http://pageperso.lif.univ-mrs.fr/~pablo.arrighi/)**
@@ -22,8 +21,8 @@ _**Léopard 2A7.**_
 * **JAVA.**
 
 ### Les logiciels utilisés: 
-* **Eclipse PlatForm.**
-* **Inkscape.**
+* **Eclipse.**
+
 
 ***
 
@@ -50,7 +49,15 @@ L’objectif de ce projet est de récupérer chacune de ces caractéristiques et
 
 ## Les sources utilisées:
 
-Nous avons baser notre travail sur  trois versions de ce logiciel:
+Nous avons baser notre travail sur la version faites par :
+
+* **[Motez MOUELHI.](mailto:mouelhi.motez13@gmail.com)**
+
+* **[Zayd HACHCHAM.](mailto:zayd.hach@gmail.com)**
+
+* **[Zakaria CHOUAFIA.](mailto:zakaria.chouafia@gmail.com)**
+
+qui à leurs tours ont basés leurs travaux sur  les trois versions suivantes :
 
 1. L’une où le déplacement des tanks est très fluide[https://github.com/pja35/JavaBotV2].
 1. L’autre offrant du syntax-highlighting pour l’édition du code python, et un drag’n drop achevé [https://github.com/kevinperrot/Demacian-tanks].
@@ -113,14 +120,16 @@ Ce package se comporte comme un radar du tank. Il permet de définir l'orientati
 
 # Le manuel de l'utilisation:
 
-## Mode Dev:
+## Modes de jeu :
+
+### Mode Dev:
   Pour y accéder, il faut clicker sur le bouton ![](https://github.com/zaydhach/ThePyBotWarPro/blob/master/src/ressources/Code-50.png).  
   Dans ce mode, l'utilisateur pourra rajouter des tanks en cliquant sur le bouton ![](https://github.com/zaydhach/ThePyBotWarPro/blob/master/src/ressources/Plus%20Math-50.png). Une fenêtre s'affiche pour permettre l'ajout d'un nouveau tank tout en lui affectant un nom et une couleur qu'on choisi depuis une palette.  
   
   Pour rajouter un script dans un tank, il faudra l'écrire dans l'éditeur de code en dessous de la liste des tanks. Juste en dessous de l'éditeur, il y a une petite page qui contient des instructions qui peuvent aider l'utilisateur pour faire bouger le tank auquel il affecte le code source.  
   Il est possible d'importer un script qui existe déjà sur la machine en appuyant sur le bouton ![](https://github.com/zaydhach/ThePyBotWarPro/blob/master/src/ressources/Add%20File-50.png). 
 
-## Mode Jeu:  
+### Mode Jeu:  
   Pour y accéder, il faut clicker sur le bouton ![](https://github.com/zaydhach/ThePyBotWarPro/blob/master/src/ressources/Controller-50'.png).  
   
   Dans ce mode, l'utilisateur peut glisser les tanks programmés pour que ces derniers bougent selon le script qu'on leur a donné. Il pourra aussi modifier un tank en faisant un clic droit dessus, une fenêtre s'affiche pour permettre de changer le nom et la couleur.  
@@ -128,10 +137,17 @@ Ce package se comporte comme un radar du tank. Il permet de définir l'orientati
   Pour ce faire, l'utilisateur doit appuyer sur le bouton ![](https://github.com/zaydhach/ThePyBotWarPro/blob/master/src/ressources/Sleep%20Mode-50.png) . Et pour arrêter les tanks il faudra appuyer sur le bouton ![](https://github.com/zaydhach/ThePyBotWarPro/blob/master/src/ressources/Start-50.png)  
 
 
-## Mode Debug:
+### Mode Debug:
   Pour y accéder, il faut clicker sur le bouton ![](https://github.com/zaydhach/ThePyBotWarPro/blob/master/src/ressources/Bug-50.png).  
 
   Dans ce mode, l'utilisateur pour code et jouer au même temps car il regroupe les deux modes Jeu et Dev. On pourra aussi savoir si on a des erreurs dans le script grâce à la console qui affiche la sortie du code exécuté.
+
+## Fonctionnalités :
+
+### Undo / Redo :
+![](https://github.com/BKader44/PyBotWarV4/blob/master/Icones%20Nouvelles%20Fonctionnalités/undo.png) ![](https://github.com/BKader44/PyBotWarV4/blob/master/Icones%20Nouvelles%20Fonctionnalités/redo.png). 
+
+ Boutons permettant d'annuler ou refaire une modification sur l'éditeur de code.
 
 # La liste des bugs:  
 
