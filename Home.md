@@ -163,18 +163,14 @@ Le bouton ![](https://github.com/BKader44/PyBotWarV4/blob/master/Icones%20Nouvel
 
 # La liste des bugs:  
 
-* **La redimensionnalité de l'arène:** quand on switch en mode Jeu, le panneau de dessin ne prend pas la taille du panel jusqu'à ce qu'on redimensionne l'interface de l'application.  
-* **La modification des tanks:** quand on veut modifier un tank, on voit sur la nouvelle fenêtre un tank bleu alors que la cloueur n'est pas sélectionnée.  
-* **Le panneau des tanks:** lors de l'ajout d'un grand nombre de tanks, le panel s'élargie. Pour corriger ce bug, il faudra mettre un JScrollPane à la place du JPanel.
-
-# Le lancement de l'application:  
-## Sous Linux:  
-Pour Lancer l'application, il suffit de se placer dans le répertoire "Pybotwar" et exécuter le script "pybotwar.sh" :
-
-/ThePyBotWarPro/Pybotwar$ bash pybotwar.sh
+* **Déplacer un tank présent sur l’aire de jeu:** Pouvoir déplacer un tank déjà présent sur le terrain du jeu lorsque le jeu est en pause.  
+* **Décalage des déplacements:** Problème de synchronisation des tanks.  
+* **Fluidité des animations:** Améliorer les animation du jeu.
+* **Editeur de tableaux:** Rajouter un mode où le joueur peut créer son propre terrain de jeu.
+* **Performances :** Trouver une solution au problème de performances (Voir partie étude des performances).
 
 
-#Etude de mémoire
+#Etude des performances :
 
  Durant nos tests du jeu, nous sentions quelques lenteurs au niveau de nos ordinateurs à chaque fois qu'on le lançait,
 les ventilateurs commençaient aussi à tourner à fond.
