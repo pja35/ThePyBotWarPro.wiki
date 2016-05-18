@@ -163,10 +163,10 @@ Le bouton ![](https://github.com/BKader44/PyBotWarV4/blob/master/Icones%20Nouvel
 
 # La liste des bugs:  
 
-* **Déplacer un tank présent sur l’aire de jeu:** Pouvoir déplacer un tank déjà présent sur le terrain du jeu lorsque le jeu est en pause.  
-* **Décalage des déplacements:** Problème de synchronisation des tanks.  
-* **Fluidité des animations:** Améliorer les animation du jeu.
-* **Editeur de tableaux:** Rajouter un mode où le joueur peut créer son propre terrain de jeu.
+* **Déplacer un tank présent sur l’aire de jeu :** Pouvoir déplacer un tank déjà présent sur le terrain du jeu lorsque le jeu est en pause.  
+* **Décalage des déplacements :** Problème de synchronisation des tanks.  
+* **Fluidité des animations :** Améliorer les animation du jeu.
+* **Editeur de tableaux :** Rajouter un mode où le joueur peut créer son propre terrain de jeu.
 * **Performances :** Trouver une solution au problème de performances (Voir partie étude des performances).
 
 
