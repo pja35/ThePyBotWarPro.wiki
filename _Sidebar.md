@@ -25,8 +25,9 @@
     * **[Mode Jeu](#mode-jeu)**  
     * **[Mode Debug](#mode-debug)**  
  * **[Fonctionnalités](#fonctionnalités-)**
-  * **[Undo / Redo](#undo--redo-)**
-* **[Le lancement de l'application](#le-lancement-de-lapplication)**  
- * **[Sous Linux](#sous-linux)**  
-* **[La liste des bugs](#la-liste-des-bugs)**  
+   * **[Undo / Redo](#undo--redo-)**
+    * **[Générateur de carte](#générateur-de-carte-)**
+    * **[Sauvegarder et revenir sur un état du jeu](#sauvegarder-et-revenir-sur-un-état-du-jeu-)**
+    * **[Autre](#autre-)** 
+* **[Etude des performances](#etude-des-performances-)**  
 * **[TODO](#todo)**  
