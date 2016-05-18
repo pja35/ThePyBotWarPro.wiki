@@ -160,16 +160,6 @@ Le bouton ![](https://github.com/BKader44/PyBotWarV4/blob/master/Icones%20Nouvel
 
 Le bouton ![](https://github.com/BKader44/PyBotWarV4/blob/master/Icones%20Nouvelles%20Fonctionnalités/Reset.png) permet de revenir sur le dernier état sauvegardé.
 
-
-# La liste des bugs:  
-
-* **Déplacer un tank présent sur l’aire de jeu :** Pouvoir déplacer un tank déjà présent sur le terrain du jeu lorsque le jeu est en pause.  
-* **Décalage des déplacements :** Problème de synchronisation des tanks.  
-* **Fluidité des animations :** Améliorer les animation du jeu.
-* **Editeur de tableaux :** Rajouter un mode où le joueur peut créer son propre terrain de jeu.
-* **Performances :** Trouver une solution au problème de performances (Voir partie étude des performances).
-
-
 #Etude des performances :
 
  Durant nos tests du jeu, nous sentions quelques lenteurs au niveau de nos ordinateurs à chaque fois qu'on le lançait,
@@ -184,12 +174,13 @@ Nous avons alors commencé à utiliser un deuxième outil eclipse "Eclipse Memor
 trouver où se situent les fuites mémoires et de détecter les gaspillages et améliorations possibles de l'utilisation de la
 mémoire. c'est là le point fort de cet outil.
 
-![](https://github.com/BKader44/PyBotWarV4/blob/master/Performances/PerfMac.png).  
+![](https://github.com/BKader44/PyBotWarV4/blob/master/Performances/PerfMac.png)  
 
 # TODO:
 
-* L’amélioration graphique de l'application.  
-* L’amélioration des scripts.  
-* Rajouter des sons.  
-* Créer des levels.  
-* Permettre à l'utilisateur de rajouter et déplacer des murs.
+* **Déplacer un tank présent sur l’aire de jeu :** Pouvoir déplacer un tank déjà présent sur le terrain du jeu lorsque le jeu est en pause.  
+* **Décalage des déplacements :** Problème de synchronisation des tanks.  
+* **Fluidité des animations :** Améliorer les animation du jeu.
+* **Editeur de tableaux :** Rajouter un mode où le joueur peut créer son propre terrain de jeu.
+* **Performances :** Trouver une solution au problème de performances (Voir partie étude des performances).
+* **Rajouter des sons**. 
