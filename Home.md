@@ -97,7 +97,7 @@ Le cahier des charges spécifiant que les scripts doivent pouvoir être écrit d
 * **TankRemote:** elle génère des « télécommandes » permettant aux scripts pythons de piloter leurs tanks respectifs.  
 * **Intelligences:** elle génère les Intelligences (classe **Intelligence**), les met dans une liste et les supervises.  
 * **Action:** énumération des actions pouvant être choisis par les scripts IA.  
-* **Script: c'est une classe qui contient les instructions et attribue le chemin du fichier script sélectionné. Elle permet aussi de générer des fichiers .py temporaires**.  
+* **Script:** c'est une classe qui contient les instructions et attribue le chemin du fichier script sélectionné. Elle permet aussi de générer des fichiers .py temporaires.  
 
 ## Physics:
 Le module physique est au cœur du projet car il définit les règles du jeu. En effet, il génère le terrain et tous les objets qui s'y trouvent et coordonne leurs actions. Ce module interagit fortement avec le module d'intelligence artificielle pour les actions des tanks et avec le module graphique auquel il transmet tous les informations nécessaire à l'affichage.  
