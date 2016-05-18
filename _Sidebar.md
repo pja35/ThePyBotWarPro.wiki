@@ -22,8 +22,8 @@
 * **[Le manuel de l'utilisation](#le-manuel-de-lutilisation)**
  * **[Modes de jeu](#modes-de-jeu-)**  
    * **[Mode Dev](#mode-dev)**  
-   * **[Mode Jeu](#mode-jeu)**  
-   * **[Mode Debug](#mode-debug)**  
+    * **[Mode Jeu](#mode-jeu)**  
+    * **[Mode Debug](#mode-debug)**  
  * **[Fonctionnalités](#fonctionnalités-)**
   * **[Undo / Redo](#undo--redo-)**
 * **[Le lancement de l'application](#le-lancement-de-lapplication)**  
