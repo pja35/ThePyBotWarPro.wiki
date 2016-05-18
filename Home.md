@@ -158,7 +158,7 @@ Le bouton ![](https://github.com/BKader44/PyBotWarV4/blob/master/Icones%20Nouvel
 
 Le bouton ![](https://github.com/BKader44/PyBotWarV4/blob/master/Icones%20Nouvelles%20Fonctionnalités/Screenshot.png) permet de sauvegarder l'état actuel du jeu, lorsque ce dernier est en pause.
 
-Le bouton ![](https://github.com/BKader44/PyBotWarV4/blob/master/Icones%20Nouvelles%20Fonctionnalités/reset.png) permet de revenir sur le dernier état sauvegardé.
+Le bouton ![](https://github.com/BKader44/PyBotWarV4/blob/master/Icones%20Nouvelles%20Fonctionnalités/Reset.png) permet de revenir sur le dernier état sauvegardé.
 
 
 # La liste des bugs:  
