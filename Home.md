@@ -145,9 +145,21 @@ Ce package se comporte comme un radar du tank. Il permet de définir l'orientati
 ## Fonctionnalités :
 
 ### Undo / Redo :
-![](https://github.com/BKader44/PyBotWarV4/blob/master/Icones%20Nouvelles%20Fonctionnalités/undo.png) ![](https://github.com/BKader44/PyBotWarV4/blob/master/Icones%20Nouvelles%20Fonctionnalités/redo.png). 
 
- Boutons permettant d'annuler ou refaire une modification sur l'éditeur de code.
+Le bouton ![](https://github.com/BKader44/PyBotWarV4/blob/master/Icones%20Nouvelles%20Fonctionnalités/undo.png) permet d'annuler une modification sur l'éditeur de code.
+
+Le bouton ![](https://github.com/BKader44/PyBotWarV4/blob/master/Icones%20Nouvelles%20Fonctionnalités/redo.png) permet de refaire une modification sur l'éditeur de code. 
+
+### Générateur de carte : 
+
+Le bouton ![](https://github.com/BKader44/PyBotWarV4/blob/master/Icones%20Nouvelles%20Fonctionnalités/genMap.png) permet de générer une nouvelle disposition des mûrs lorsque le terrain de jeu est vide.
+
+### Sauvegarder et revenir sur un état du jeu :
+
+Le bouton ![](https://github.com/BKader44/PyBotWarV4/blob/master/Icones%20Nouvelles%20Fonctionnalités/Screenshot.png) permet de sauvegarder l'état actuel du jeu, lorsque ce dernier est en pause.
+
+Le bouton ![](https://github.com/BKader44/PyBotWarV4/blob/master/Icones%20Nouvelles%20Fonctionnalités/reset.png) permet de revenir sur le dernier état sauvegardé.
+
 
 # La liste des bugs:  
 
