@@ -149,6 +149,8 @@ Nous avons alors commencé à utiliser un deuxième outil eclipse "Eclipse Memor
 trouver où se situent les fuites mémoires et de détecter les gaspillages et améliorations possibles de l'utilisation de la
 mémoire. c'est là le point fort de cet outil.
 
+![](https://github.com/BKader44/PyBotWarV4/blob/master/Performances/PerfMac.png).  
+
 # TODO:
 
 * L’amélioration graphique de l'application.  
