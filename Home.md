@@ -188,7 +188,9 @@ Nous avons alors commencé à utiliser un deuxième outil eclipse "Eclipse Memor
 trouver où se situent les fuites mémoires et de détecter les gaspillages et améliorations possibles de l'utilisation de la
 mémoire. c'est là le point fort de cet outil.
 
-![](https://github.com/BKader44/PyBotWarV4/blob/master/Performances/PerfMac.png)  
+![](https://github.com/BKader44/PyBotWarV4/blob/master/Performances/PerfMac.png)
+
+Le suspect le plus probable de cette fuite de mémoire s'avère être la bibliothèque "Jython" qui pour l'instant nous est indispensable pour le bon fonctionnement du jeu. Néanmoins, nous avons essayé de remplacer la version actuel de "Jython" par une version antérieur, et les résultats étaient plutôt étonnant, les pertes de mémoire ont été divisé par deux.  
 
 # TODO:
 
