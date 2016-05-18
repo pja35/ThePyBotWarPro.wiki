@@ -174,6 +174,8 @@ Le bouton ![](https://github.com/BKader44/PyBotWarV4/blob/master/Icones%20Nouvel
 
 * Modifier un script modifie aussi le comportement des tanks présents sur le terrain du jeu et partageant ce même script.
 
+* Effectuer un double clic sur une des fonctions du menu "Aide" permet de l'ajouter à l'éditeur de code.
+
 #Etude des performances :
 
  Durant nos tests du jeu, nous sentions quelques lenteurs au niveau de nos ordinateurs à chaque fois qu'on le lançait,
