@@ -160,6 +160,20 @@ Le bouton ![](https://github.com/BKader44/PyBotWarV4/blob/master/Icones%20Nouvel
 
 Le bouton ![](https://github.com/BKader44/PyBotWarV4/blob/master/Icones%20Nouvelles%20Fonctionnalités/Reset.png) permet de revenir sur le dernier état sauvegardé.
 
+### Autre :
+
+* Clic droit sur un tank placé sur le terrain affiche un menu contextuel permettant désormais de l'orienter ou le supprimer.
+
+* Orienter un tank placé sur le terrain à l'aide des flèches directionnelles sur le clavier.
+
+* Les messages de la console sont affichés de la même couleur du tank à qui ils se rattachent.
+
+* Modifier le nom d'un script en effectuant un clic droit sur le script du menu "vos tanks".
+
+* Une icone ![](https://github.com/BKader44/PyBotWarV4/blob/master/Icones%20Nouvelles%20Fonctionnalités/warning.png) est affichée à la droite des tanks dont le script contient des erreurs.
+
+* Modifier un script modifie aussi le comportement des tanks présents sur le terrain du jeu et partageant ce même script.
+
 #Etude des performances :
 
  Durant nos tests du jeu, nous sentions quelques lenteurs au niveau de nos ordinateurs à chaque fois qu'on le lançait,
