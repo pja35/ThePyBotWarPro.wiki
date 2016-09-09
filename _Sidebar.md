@@ -2,6 +2,7 @@
 ***
 * **[Informations générales](#informations-g%C3%A9n%C3%A9rales)**  
  * **[Nom du logiciel](#nom-du-logiciel)**   
+ * **[Installation](#installation)**
  * **[Membres du groupe](#membres-du-groupe)**  
  * **[Les encadrants](#les-encadrants)**  
  * **[Le langage de programmation utilisé](#le-langage-de-programmation-utilis%C3%A9)**  
