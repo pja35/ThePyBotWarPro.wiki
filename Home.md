@@ -3,6 +3,12 @@
 ### Nom du logiciel: 
 _**PyBotWar V4.**_
 
+### Installation
+Pour lancer l'application
+```
+$ ./gradlew run
+```
+
 ### Membres du groupe :
 
 * **[Abdelkader BENAMEUR.](mailto:benameur.kader@gmail.com)**
